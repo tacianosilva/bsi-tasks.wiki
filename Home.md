@@ -11,6 +11,14 @@
 
 ### M01 - Definição dos Projetos
 
+Definição dos Projetos de 2017.2 e criação do documento de visão. 
+O documento de visão contém: 
+
+* Descrição do Projeto 
+* Lista de Requisitos Funcionais (RF) 
+* Lista de Requisitos Não Funcionais (RNF) 
+* Perfis do Usuário
+
 ### M02 - Fase de Inicialização
 
 ### M03 - Fase de Planejamento
