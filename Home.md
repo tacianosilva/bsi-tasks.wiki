@@ -34,4 +34,14 @@ Fase de Inicialização do processo de desenvolvimento YP. Os seguintes artefato
 * Modelo Conceitual (Diagrama de Classes UML dos conceitos)
 * Proposta de Tela Padrão do Software
 
+Nesta fase definimos também o caso de uso base, com os elementos da arquitetura.
+
 ### M03 - Fase de Planejamento
+
+Planejar datas e atividades para as iterações e o plano de release.
+
+Um modelo do plano de release pode ser encontrado no link: [Plano de Release - Projeto APF](https://github.com/tacianosilva/apf-bsi/wiki/Plano-de-Release-e-Plano-de-Itera%C3%A7%C3%A3o)
+
+### Fase de Implementação
+
+A fase de implementação será dividida em vários milestones para cada iteração.
