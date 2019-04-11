@@ -1,13 +1,19 @@
-# Projetos do Período 2019.1
+# Descrição das Atividades nos Projetos
 
-* https://github.com/
+A seguir descrevemos as atividades das iterações 01, 02 e 03 do Release 01.
+
+## Projetos do Período 2019.1
+
 * https://github.com/
 * https://github.com/
 * https://github.com/
 
 ## Plano de Release e Atividades dos Projetos
 
-Releases
+Temos dois modelos para o Plano de Release e Iteração.
+
+* Modelo em Planilha [Aqui!](https://docs.google.com/spreadsheets/d/1X8nmbJj9p8mg8rW8lE_v2uWqZJIyNS8CmYS_0tHZ6iw/edit)
+* Modelo em Wiki do GitHub: [Plano de Release do Projeto APF](https://github.com/tacianosilva/apf-bsi/wiki/Plano-de-Release-e-Plano-de-Itera%C3%A7%C3%A3o)
 
 ### Iteração 01 - Fase de Inicialização
 
@@ -35,6 +41,4 @@ Nesta fase definimos também o caso de uso base, com os elementos da arquitetura
 
 ### Iteração 03 - Fase de Implementação
 
-Planejar datas e atividades para as iterações e o plano de release.
-
-Um modelo do plano de release pode ser encontrado no link: [Plano de Release - Projeto APF](https://github.com/tacianosilva/apf-bsi/wiki/Plano-de-Release-e-Plano-de-Itera%C3%A7%C3%A3o)
+Em definição...
