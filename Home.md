@@ -6,25 +6,25 @@ O fluxo de desenvolvimento acadêmico utilizado no ensino é inspirado no easYPr
 
 ![Fluxo BSI](https://labens-ufrn.github.io/images/fluxo-dev-bsi-v3.1.jpg)
 
+Detalhes na página do LABENS - (https://labens-ufrn.github.io/).
+
 ## Projetos do Período 2019.1
 
-* https://github.com/
-* https://github.com/
-* https://github.com/
+* [Detalhes dos Projetos do Período 2019.1](https://github.com/tacianosilva/bsi-tasks/wiki/Projetos-2019.1)
 
-[Detalhes dos Projetos](https://github.com/tacianosilva/bsi-tasks/wiki/Projetos-2019.1)
+### GitHub dos Projetos
+
+* https://github.com/
+* https://github.com/
+* https://github.com/
 
 ## Plano de Release e Plano de Interação
 
-Um modelo do plano de release pode ser encontrado no link: [Plano de Release - Projeto APF](https://github.com/tacianosilva/apf-bsi/wiki/Plano-de-Release-e-Plano-de-Itera%C3%A7%C3%A3o)
+Temos dois modelos para o Plano de Release e Iteração.
+
+* Modelo em Planilha [Aqui!](https://docs.google.com/spreadsheets/d/1X8nmbJj9p8mg8rW8lE_v2uWqZJIyNS8CmYS_0tHZ6iw/edit)
+* Modelo em Wiki do GitHub: [Plano de Release do Projeto APF](https://github.com/tacianosilva/apf-bsi/wiki/Plano-de-Release-e-Plano-de-Itera%C3%A7%C3%A3o)
 
 ### Períodos Anteriores
 
-## Projetos do Período 2017.2
-
-* https://github.com/ZASOUROUNIJ/SEES
-* https://github.com/Sergiany/kungfood
-* https://github.com/victorsdantas/projeto-pereira-aguas
-* https://github.com/heitormedeiros/sige-pm
-
-[Detalhes dos Projetos](https://github.com/tacianosilva/bsi-tasks/wiki/Projetos-2017.2)
+* [Detalhes dos Projetos do Período 2017.2](https://github.com/tacianosilva/bsi-tasks/wiki/Projetos-2017.2)
