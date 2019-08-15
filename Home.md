@@ -15,6 +15,9 @@ Este repositório contém material de apoio para as disciplinas ministradas pelo
 
 Acesse também a página do LABENS - Laboratório de Pesquisa - (https://labens-ufrn.github.io/).
 
-* https://github.com/
-* https://github.com/
-* https://github.com/
+* APF 
+  * utiliza Java e Spring
+  * https://github.com/labens-ufrn/apf-bsi
+* SuggestClasses
+  * utiliza Python e Django
+  * https://github.com/labens-ufrn/suggestclasses
