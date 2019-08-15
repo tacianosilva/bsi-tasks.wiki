@@ -1,4 +1,4 @@
-# Bem-vindo
+# Bem-vindo!
 
 Este repositório contém material de apoio para as disciplinas ministradas pelo [Prof. Taciano](https://github.com/tacianosilva) do Bacharelado em Sistemas de Informação - UFRN.
 
