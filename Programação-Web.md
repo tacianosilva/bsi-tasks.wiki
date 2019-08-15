@@ -13,6 +13,6 @@ O projeto *MyProject* é o projeto que contém exemplos de programação para we
 
 ## Projetos para Contribuição
 
-* [APF - Java + Spring](https://github.com/tacianosilva/myproject)
-* [SuggestClasses - Python + Django](https://github.com/tacianosilva/myproject)
+* APF (utiliza Java e Spring) - https://github.com/labens-ufrn/apf-bsi
+* SuggestClasses (utiliza Python e Django) - https://github.com/labens-ufrn/suggestclasses
 
